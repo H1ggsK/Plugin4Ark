@@ -1,0 +1,15 @@
+name: Plugin4Ark
+main: com.h1ggsk.plugin4Ark.Plugin4Ark
+version: 1.0
+api-version: 1.21
+commands:
+  recording:
+    description: Toggle server recording lock state
+    usage: /recording <action|cut>
+    permission: plugin4ark.recording
+    permission-message: You don't have permission to use this command.
+permissions:
+  plugin4ark.recording:
+    description: Allows use of /recording commands
+    default: op
+authors: [ H1ggsK ]
